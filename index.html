@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fortune TV Player</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Fortune TV</h1>
+
+      <div class="player-shell">
+        <video id="video" controls autoplay playsinline muted></video>
+
+        <div id="buffering" class="overlay hidden" role="status" aria-live="polite">
+          Buffering…
+        </div>
+
+        <div id="error" class="overlay hidden" role="alert"></div>
+
+        <button id="fullscreenBtn" class="fullscreen-btn" type="button">
+          Fullscreen
+        </button>
+      </div>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
